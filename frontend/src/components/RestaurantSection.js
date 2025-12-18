@@ -16,6 +16,9 @@ const RestaurantSection = () => {
     { key: 'indonesian', title: t.menu.categories.indonesian, items: menuData.indonesian },
     { key: 'pribumi', title: t.menu.categories.pribumi, items: menuData.pribumi },
     { key: 'rindu', title: t.menu.categories.rindu, items: menuData.rindu },
+    { key: 'drinks_coffee', title: t.menu.categories.drinks_coffee, items: menuData.drinks_coffee },
+    { key: 'drinks_milk', title: t.menu.categories.drinks_milk, items: menuData.drinks_milk },
+    { key: 'drinks_tea', title: t.menu.categories.drinks_tea, items: menuData.drinks_tea },
   ];
 
   const toggleCategory = (key) => {
