@@ -49,8 +49,8 @@ const VillaSection = () => {
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://customer-assets.emergentagent.com/job_asmaraloka-retreat/artifacts/2h15tm01_a4.png"
-                  alt="Cinta & Sita Area"
+                  src="https://customer-assets.emergentagent.com/job_asmaraloka-retreat/artifacts/v64e2pp0_2025-10-01.webp"
+                  alt="Asmaraloka Villa Accommodations"
                   className="w-full h-full object-cover"
                 />
               </div>
