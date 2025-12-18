@@ -15,7 +15,7 @@ const HeroSection = () => {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_asmaraloka-retreat/artifacts/wf155flt_2025-10-01.webp)',
+          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_asmaraloka-retreat/artifacts/s8y9t7g5_unnamed.webp)',
         }}
       ></div>
       
