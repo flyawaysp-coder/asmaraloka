@@ -81,6 +81,38 @@ export const menuData = {
       description: 'Set Menu & Table Decoration',
       perCouple: true
     }
+  ],
+  drinks_coffee: [
+    { name: 'Espresso / Espresso on the Rock', price: 15000 },
+    { name: 'Americano', price: 17000 },
+    { name: 'Vietnam Drip', price: 20000 },
+    { name: 'Cappuccino', price: 22000 },
+    { name: 'Coffee Latte', price: 22000 },
+    { name: 'V60', price: 20000 },
+    { name: 'Kopi Susu', price: 15000 },
+    { name: 'Kopi Tubruk', price: 15000 },
+    { name: 'Kopi Butter', price: 20000 },
+    { name: 'Kopi Susu Gula Aren', price: 22000 }
+  ],
+  drinks_milk: [
+    { name: 'Macadamia Latte', price: 22000 },
+    { name: 'Salted Caramel', price: 22000 },
+    { name: 'Red Velvet Latte', price: 22000 },
+    { name: 'Hazelnut Latte', price: 22000 },
+    { name: 'Butter Scotch', price: 22000 },
+    { name: 'Matcha Latte', price: 22000 },
+    { name: 'Milkshake (Choco/Vanilla/Strawberry)', price: 22000 },
+    { name: 'Chocolatte (Hot / Ice)', price: 22000 }
+  ],
+  drinks_tea: [
+    { name: 'The Original', price: 10000 },
+    { name: 'Lychee Tea', price: 18000 },
+    { name: 'Lemon Tea', price: 18000 },
+    { name: 'Rose Tea', price: 18000 },
+    { name: 'Jasmine Tea', price: 18000 },
+    { name: 'Thai Tea', price: 18000 },
+    { name: 'Teh Tarik', price: 18000 },
+    { name: 'Artisan Tea (Chamomile, Earl Grey, Hibiscus)', price: 25000 }
   ]
 };
 
