@@ -161,11 +161,13 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Contact Form API Implementation"
-    - "API Response Validation"
-    - "Data Storage and Persistence"
+    - "Language Switcher Implementation"
+    - "Navigation & Smooth Scrolling"
+    - "Contact Form Implementation"
+    - "WhatsApp Integration"
+    - "Mobile Responsiveness"
   stuck_tasks: []
-  test_all: false
+  test_all: true
   test_priority: "high_first"
 
 frontend:
