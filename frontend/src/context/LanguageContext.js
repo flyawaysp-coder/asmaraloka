@@ -21,7 +21,7 @@ export const translations = {
     about: {
       title: 'About Asmaraloka Villa & Resto',
       subtitle: 'Your Mountain Retreat',
-      desc1: 'Nestled in the peaceful highlands of East Java, Asmaraloka Villa & Resto offers a perfect escape from the everyday. Our villa and restaurant combine natural beauty with warm hospitality to create unforgettable moments.',
+      desc1: 'Nestled in the peaceful highlands of Trawas East Java, Asmaraloka Villa & Resto offers a perfect escape from the everyday. Our villa and restaurant combine natural beauty with warm hospitality to create unforgettable moments.',
       desc2: 'Whether you seek a romantic getaway, a family retreat, or a place to celebrate special moments, Asmaraloka provides the tranquility and comfort you deserve.',
       values: {
         comfort: 'Comfort',
