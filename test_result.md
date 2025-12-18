@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "Test the Asmaraloka Villa & Resto website backend contact form API functionality"
+user_problem_statement: "Test the complete Asmaraloka Villa & Resto website frontend functionality including language switcher, navigation, hero section, restaurant menu, gallery, contact form, and mobile responsiveness"
 
 backend:
   - task: "Contact Form API Implementation"
