@@ -9,7 +9,6 @@ const API = `${BACKEND_URL}/api`;
 
 const ContactSection = () => {
   const { t } = useLanguage();
-  const { toast } = useToast();
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -29,20 +28,16 @@ const ContactSection = () => {
     setIsSubmitting(true);
 
     try {
-      // This will be connected to backend later
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      await axios.post(`${API}/contact`, formData);
       
-      toast({
-        title: t.contact.form.success,
+      toast.success(t.contact.form.success, {
         description: "We'll get back to you soon!",
       });
       
       setFormData({ name: '', email: '', message: '' });
     } catch (error) {
-      toast({
-        title: t.contact.form.error,
-        variant: "destructive"
-      });
+      console.error('Error submitting contact form:', error);
+      toast.error(t.contact.form.error);
     } finally {
       setIsSubmitting(false);
     }
