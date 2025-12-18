@@ -58,6 +58,9 @@ export const translations = {
         indonesian: 'Indonesian Food',
         pribumi: 'Asmara Pribumi',
         rindu: 'Rindu Penyét',
+        drinks_coffee: 'Coffee Based',
+        drinks_milk: 'Milk Based',
+        drinks_tea: 'Tea Based',
         packages: 'Romantic Packages'
       }
     },
