@@ -110,7 +110,7 @@ export const translations = {
     about: {
       title: 'Tentang Asmaraloka Villa & Resto',
       subtitle: 'Tempat Peristirahatan Anda di Pegunungan',
-      desc1: 'Terletak di dataran tinggi yang damai di Jawa Timur, Asmaraloka Villa & Resto menawarkan pelarian sempurna dari kesibukan sehari-hari. Villa dan restoran kami menggabungkan keindahan alam dengan keramahan hangat untuk menciptakan momen yang tak terlupakan.',
+      desc1: 'Terletak di dataran tinggi yang damai di Trawas Jawa Timur, Asmaraloka Villa & Resto menawarkan pelarian sempurna dari kesibukan sehari-hari. Villa dan restoran kami menggabungkan keindahan alam dengan keramahan hangat untuk menciptakan momen yang tak terlupakan.',
       desc2: 'Baik Anda mencari liburan romantis, retret keluarga, atau tempat untuk merayakan momen spesial, Asmaraloka menyediakan ketenangan dan kenyamanan yang Anda layak dapatkan.',
       values: {
         comfort: 'Kenyamanan',
