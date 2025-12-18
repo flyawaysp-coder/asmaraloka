@@ -147,6 +147,9 @@ export const translations = {
         indonesian: 'Makanan Indonesia',
         pribumi: 'Asmara Pribumi',
         rindu: 'Rindu Penyét',
+        drinks_coffee: 'Berbasis Kopi',
+        drinks_milk: 'Berbasis Susu',
+        drinks_tea: 'Berbasis Teh',
         packages: 'Paket Romantis'
       }
     },
